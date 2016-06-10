@@ -1,5 +1,3 @@
-# Publications
-
 TODO: list of publications here
 
 # References
