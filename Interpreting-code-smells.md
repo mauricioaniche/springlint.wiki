@@ -1,5 +1,3 @@
-# Code Smells
-
 Springlint also detects different code smells in Spring MVC systems.  
 Currently, we support 6 smells:
 
