@@ -1,5 +1,3 @@
-# Code Metrics
-
 Springlint compares your classes to a benchmark of thousands of classes from 120 Spring MVC systems. 
 The tool produces a treemap. Red dark squares mean your class is within the 10% worst classes (classes with highest values) in the benchmark. Light red squares (10-20%), yellow (20-30%), green (30%-100%) are the other categories. Also, the size of the square is proportional to the metric value: the bigger the square the higher the metric value. In practice, you should be worried about red classes.
 
